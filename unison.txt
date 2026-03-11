@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unison Group - Global E-Commerce Solutions</title>
+    <meta name="Unison Group provides global e-commerce solutions including eBay account management, product sourcing from Pakistan, and professional training. Grow your business with us.">
+    <title>Unison Group - Global E-Commerce Solutions| eBay & Product Sourcing</title>
     <link rel="icon" type="image/png" href="https://image2url.com/r2/default/images/1773221603506-cfa9f272-ffcb-4936-a50f-3830f5be09e6.png">
     <style>
         * {
@@ -1471,4 +1471,5 @@
         });
     </script>
 </body>
+
 </html>
